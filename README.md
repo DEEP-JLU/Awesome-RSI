@@ -3,10 +3,11 @@
 <div align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="http://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-green.svg" alt="PRs welcome"></a>
-  <a href="https://github.com/DEEP-JLU/Awesome-RSI-Papers"><img src="https://img.shields.io/github/stars/DEEP-JLU/Awesome-RSI-Papers?style=flat" alt="GitHub stars"></a>
+  <a href="https://arxiv.org/abs/2611.37168"><img src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&style=flat-square" alt="arXiv:2611.37168"></a>
+  <a href="https://github.com/DEEP-JLU/Awesome-RSI"><img src="https://img.shields.io/github/stars/DEEP-JLU/Awesome-RSI?style=flat" alt="GitHub stars"></a>
 </div>
 
-A curated collection of research papers, benchmarks, and open-source projects on **Recursive Self-Improvement**. This repository accompanies the survey *What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement* and will be continuously updated.
+A curated collection of research papers, benchmarks, and open-source projects on **Recursive Self-Improvement**. This repository accompanies the survey *[What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](https://arxiv.org/abs/2611.37168)* and will be continuously updated.
 
 Recursive Self-Improvement studies how execution experience and feedback support persistent improvements to foundation models, agent harnesses, environments, and the improver itself. Building on the complementary axes of **What Improves** and **Who Drives Improve**, the collection organizes existing research into **seven interrelated milestones** toward reliable RSI, emphasizing appropriate evolution targets, valid feedback, and verifiable future improvement capability.
 
@@ -14,11 +15,23 @@ Recursive Self-Improvement studies how execution experience and feedback support
 
 **📃 Please [cite our paper](#-citation)** if you find this survey or repository helpful.
 
+```bibtex
+@misc{liu2026improvesdrivesitroadmap,
+  title={What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement},
+  author={Zhaoxu Liu and Yuyuan Feng and Sihan Huang and Haocong Niu and Chaobin Yang and Yujing Zhang and Chang Yang and Wei Chen and Jiwei Zheng and Jiao Li and Zhihong Zhang and Xiao Huang and Xin Wang and Qinggang Zhang and Yi Chang},
+  year={2026},
+  eprint={2611.37168},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2611.37168},
+}
+```
+
 ---
 
 ## 🎉 News
 
-- **[2026-11]** We release the initial resource collection for Recursive Self-Improvement.
+- **[2026-11]** We release our survey *[What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](https://arxiv.org/abs/2611.37168)* and the accompanying resource collection.
 
 ## Overview
 
@@ -903,29 +916,16 @@ Representative systems and application domains covered by the survey:
 If you find this repository useful, please cite the accompanying survey:
 
 ```bibtex
-@unpublished{liu2026reliablersi,
+@misc{liu2026improvesdrivesitroadmap,
   title={What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement},
-  author={Zhaoxu Liu and
-          Yuyuan Feng and
-          Sihan Huang and
-          Haocong Niu and
-          Chaobin Yang and
-          Yujing Zhang and
-          Chang Yang and
-          Wei Chen and
-          Jiwei Zheng and
-          Jiao Li and
-          Zhihong Zhang and
-          Xiao Huang and
-          Xin Wang and
-          Qinggang Zhang and
-          Yi Chang},
-  note={Manuscript},
-  year={2026}
+  author={Zhaoxu Liu and Yuyuan Feng and Sihan Huang and Haocong Niu and Chaobin Yang and Yujing Zhang and Chang Yang and Wei Chen and Jiwei Zheng and Jiao Li and Zhihong Zhang and Xiao Huang and Xin Wang and Qinggang Zhang and Yi Chang},
+  year={2026},
+  eprint={2611.37168},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2611.37168},
 }
 ```
-
-> The citation metadata will be updated when the manuscript is publicly available.
 
 ## Acknowledgments
 
