@@ -140,6 +140,7 @@ Based on the **What Improves** and **Who Drives Improve** axes in Fig. 1, we org
 - (Openreview 2026) Towards AI That Improves Itself: A Survey of Recursive Self-Improvement [[Paper]](https://openreview.net/forum?id=I3fKQbRUGy)
 - (TACL 2024) When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs [[Paper]](https://aclanthology.org/2024.tacl-1.78/)
 - (arXiv 2024) LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods [[Paper]](https://arxiv.org/abs/2412.05579v2)
+- (Research Square 2026) What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification [[Paper]](https://doi.org/10.21203/rs.3.rs-10060294/v1)
 
 ## 📜 Research Papers
 
