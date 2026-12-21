@@ -302,6 +302,7 @@ Research papers are organized by the seven milestones introduced in the [Overvie
 - (arXiv 2026) **HarnessDev** — HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness? [[Paper]](https://arxiv.org/abs/2609.01437)
 - (arXiv 2026) **Rethinking** — Rethinking the Evaluation of Harness Evolution for Agents [[Paper]](https://arxiv.org/abs/2607.12227)
 - (arXiv 2026) **HarnessCompass** — HarnessCompass: Guiding Automatic Harness Evolution toward Generalizable and Effective Agent Harnesses [[Paper]](https://arxiv.org/abs/2608.01918)
+- (ICLR 2027) **AutoRef** — AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation [[Paper]](https://arxiv.org/abs/2609.35530) [[Code]](https://github.com/KuOnoda/AutoRef)
 
 ### Milestone IV: Building Environment
 
