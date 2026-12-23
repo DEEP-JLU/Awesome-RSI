@@ -864,6 +864,7 @@ Representative systems and application domains covered by the survey:
 - [The AI Scientist-v2](https://arxiv.org/abs/2504.08066)
 - [The Agentic Scientist](https://arxiv.org/abs/2610.18933)
 - [ScientistTwo](https://arxiv.org/abs/2609.19644)
+- [Agon](https://arxiv.org/abs/2606.24177)
 
 ### Scientific Discovery
 
@@ -877,6 +878,7 @@ Representative systems and application domains covered by the survey:
 - [LLM-RDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC11585555/)
 - [HypoForge](https://arxiv.org/abs/2608.25770)
 - [The Little Scientist](https://arxiv.org/abs/2608.16951)
+- [AutoNumerics](https://arxiv.org/abs/2602.17607)
 
 ### Web and Digital Agents
 
