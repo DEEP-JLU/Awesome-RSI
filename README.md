@@ -267,6 +267,7 @@ Research papers are organized by the seven milestones introduced in the [Overvie
 - (arXiv 2026) **MemSyco-Bench** — MemSyco-Bench: Benchmarking Sycophancy in Agent Memory [[Paper]](https://arxiv.org/abs/2607.01071)
 - (arXiv 2026) **RSIAgent** — RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments [[Paper]](https://arxiv.org/abs/2609.15364)
 - (arXiv 2026) **MemAdapter** — Memadapter: Counterfactual Adaptation Against Memory-induced Sycophancy [[Paper]](https://arxiv.org/abs/2610.05162)
+- (arXiv 2026) **MixUA** — Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction [[Paper]](https://arxiv.org/abs/2611.10439)
 
 #### Skill Evolution
 
